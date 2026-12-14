@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jetpack</title>
+    <meta
+      name="description"
+      content="Andy, Anthony and Niko met on Carbon13 cohort 11. Tell them the problem and they'll see if they can help."
+    />
+    <meta name="theme-color" content="#ffd45a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Jetpack" />
+    <meta property="og:title" content="Jetpack" />
+    <meta
+      property="og:description"
+      content="Andy, Anthony and Niko met on Carbon13 cohort 11. Tell them the problem and they'll see if they can help."
+    />
+    <meta property="og:url" content="https://lifes-tile.com/jetpack" />
+    <meta
+      property="og:image"
+      content="https://lifes-tile.com/assets/jetpack/sprout.png?v=20261208"
+    />
+    <meta property="og:image:width" content="590" />
+    <meta property="og:image:height" content="840" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jetpack" />
+    <meta
+      name="twitter:description"
+      content="Andy, Anthony and Niko met on Carbon13 cohort 11. Tell them the problem and they'll see if they can help."
+    />
+    <meta
+      name="twitter:image"
+      content="https://lifes-tile.com/assets/jetpack/sprout.png?v=20261208"
+    />
+    <link rel="icon" type="image/png" href="assets/jetpack/sprout.png?v=20261208" />
+    <link rel="apple-touch-icon" href="assets/jetpack/sprout.png?v=20261208" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Titan+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/jetpack.css?v=20261209f" />
+  </head>
+  <body>
+    <a class="skip" href="#hello">Skip to the story</a>
+    <div class="field">
+      <main class="window" id="top">
+        <div class="sheet">
+          <section class="hero" id="hello">
+            <div class="hero-copy">
+              <div class="hero-lock">
+                <h1>&lt; team_name &gt;</h1>
+                <p class="lede">
+                  Hi everyone.<br />
+                  We are Andy, Anthony &amp; Niko.
+                </p>
+                <p class="pitch">
+                  We're a <span class="mark">creative product studio</span> that helps climate teams tell their story. Plus, we design and build the tools they need to accelerate their mission.
+                </p>
+                <p class="ps">(P.S. we’re still working on the name…)</p>
+              </div>
+            </div>
+          </section>
+
+          <div class="checker" aria-hidden="true"></div>
+
+          <section class="band team" id="team">
+            <!--
+              Photos and LinkedIn: fill photo + linkedin in #jetpack-people.
+              photo is a path like assets/jetpack/andy.jpg
+              linkedin is a full https://www.linkedin.com/in/... URL
+            -->
+            <script type="application/json" id="jetpack-people">
+              {
+                "andy": { "name": "Andy", "photo": "assets/jetpack/andy.jpg", "linkedin": "https://www.linkedin.com/in/andrewsheat/" },
+                "anthony": { "name": "Anthony", "photo": "assets/jetpack/anthony.jpg", "linkedin": "https://www.linkedin.com/in/ant-rubinstein/" },
+                "niko": { "name": "Niko", "photo": "assets/jetpack/niko.jpg", "linkedin": "https://www.linkedin.com/in/nikolajbuhl/" }
+              }
+            </script>
+            <div class="people">
+              <article class="card" data-person="andy">
+                <div class="titlebar">
+                  <span class="card-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <h2>Andy - Commercial</h2>
+                </div>
+                <div class="stage" tabindex="0">
+                  <div class="inner">
+                    <div class="face front">
+                      <div class="portrait">
+                        <img alt="" hidden />
+                      </div>
+                    </div>
+                    <div class="face back">
+                      <div class="bio-scroll">
+                        <p class="bio">Andy cofounded Rhynco, an agri-tech startup that uses insects to turn palm-oil waste into oils, protein and fertiliser. He has progressed the technology from TRL 2 to TRL 5 and built commercial relationships across the palm oil industry. Before that he was a strategy consultant at OC&amp;C, advising private-equity and corporate clients in the UK and US on growth, due diligence and commercial work across tech, climate and sustainability.</p>
+                        <p class="bio">He studied Natural Sciences at Cambridge, ranking first in Earth Sciences, and spent a summer at Harvard researching Jupiter’s climate with data from NASA’s Juno mission. He met Anthony and Niko on <a href="https://carbonthirteen.com/" target="_blank" rel="noopener noreferrer">Carbon13</a>. At the studio he works on the commercial side.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <span class="socials">
+                  <a class="li" data-linkedin><span class="in-mark" aria-hidden="true">in</span>LinkedIn</a>
+                </span>
+              </article>
+
+              <article class="card" data-person="anthony">
+                <div class="titlebar">
+                  <span class="card-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <h2>Anthony - Creative</h2>
+                </div>
+                <div class="stage" tabindex="0">
+                  <div class="inner">
+                    <div class="face front">
+                      <div class="portrait">
+                        <img alt="" hidden />
+                      </div>
+                    </div>
+                    <div class="face back">
+                      <div class="bio-scroll">
+                        <p class="bio">Anthony is an award winning film director / VFX artist / general creative nerd.</p>
+                        <p class="bio">Armed with an Engineering degree from the University of Cambridge and a couple of years working internally at Red Bull Media House — he’s spent the last few years directing TV commercials for big brands such as Google, Meta, Sky &amp; Ford — and music videos, for artists like Sean Paul and Camila Cabello. He won a ‘Young Director Award’ at Cannes Lions and his zero-budget pandemic short film <em>There’s Something Going Around</em> is preserved in the BFI national archives.</p>
+                        <p class="bio">In his work he is all about innovating and pushing boundaries, he loves that intersection where tech meets art, and <strong>especially</strong> loves getting his hands dirty designing creative contraptions and plotting out intricate animations. Now he’s looking to find climate tech ventures that need help amplifying their mission &amp; spreading the word to the masses.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <span class="socials">
+                  <a class="ig" href="https://www.instagram.com/ant.rubinstein/" target="_blank" rel="noopener noreferrer" aria-label="Anthony on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg></a>
+                  <a class="li" data-linkedin><span class="in-mark" aria-hidden="true">in</span>LinkedIn</a>
+                  <a class="site" href="https://arvisual.co/" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="12" cy="12" rx="4" ry="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                    Portfolio
+                  </a>
+                </span>
+              </article>
+
+              <article class="card" data-person="niko">
+                <div class="titlebar">
+                  <span class="card-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <h2>Niko - Product</h2>
+                </div>
+                <div class="stage" tabindex="0">
+                  <div class="inner">
+                    <div class="face front">
+                      <div class="portrait">
+                        <img alt="" hidden />
+                      </div>
+                    </div>
+                    <div class="face back">
+                      <div class="bio-scroll">
+                        <p class="bio">Niko turns ideas into products people can use. He previously led product at Encord, a $110m Series C AI data infrastructure startup, as it scaled from 10 to 180 people and supported more than 300 leading AI teams at companies such as Toyota Woven, Synthesia, Pickle Robot, Zipline, and UiPath. He is also the co-founder and CTO of VolunTT.</p>
+                        <p class="bio">At the studio he works on product, software and AI. Getting to the bottom of the client problem, figuring out what's worth building, then helping design and ship it to production.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <span class="socials">
+                  <a class="li" data-linkedin><span class="in-mark" aria-hidden="true">in</span>LinkedIn</a>
+                </span>
+              </article>
+            </div>
+          </section>
+
+          <section class="band problem" id="problem">
+            <div class="bursts" aria-hidden="true">
+              <div class="burst burst-gold"><span>???</span></div>
+              <div class="burst burst-blue"><span>???</span></div>
+            </div>
+            <p class="kicker">The one thing we don't know…</p>
+            <p class="big">is what you're stuck on</p>
+          </section>
+
+          <section class="band you">
+            <div class="you-copy">
+              <p class="you-kicker">So that's where</p>
+              <p class="you-word">You</p>
+              <p class="you-rest">come in.</p>
+              <p class="you-invite">Bring us one thing on your mind: an upcoming rebrand, a launch film, a product idea or a repetitive task. In a 20-minute call, we'll tell you if we can help and what we'd try first.</p>
+              <a class="pill" href="mailto:Anthonyrb1@gmail.com,lhub.nb@gmail.com?subject=Get%20in%20touch">Schedule introduction</a>
+            </div>
+          </section>
+
+          <section class="band clients">
+            <p class="clients-label">We've worked with:</p>
+            <div class="client-marquee">
+              <div class="client-track">
+              <ul class="client-list">
+                <li><img src="assets/jetpack/logos/google.svg?v=color" alt="Google" /></li>
+                <li><img src="assets/jetpack/logos/meta.svg?v=color" alt="Meta" /></li>
+                <li><img src="assets/jetpack/logos/ford.svg?v=color" alt="Ford" /></li>
+                <li><img src="assets/jetpack/logos/redbull.svg?v=color" alt="Red Bull" /></li>
+                <li><img src="assets/jetpack/logos/toyota.svg?v=color" alt="Toyota Woven" /></li>
+                <li><img src="assets/jetpack/logos/pickle.png?v=color" alt="Pickle Robot" /></li>
+                <li><img src="assets/jetpack/logos/zipline.svg?v=color" alt="Zipline" /></li>
+                <li><img src="assets/jetpack/logos/dyna.svg?v=color" alt="Dyna Robotics" /></li>
+                <li><img src="assets/jetpack/logos/uipath.svg?v=color" alt="UiPath" /></li>
+              </ul>
+              <ul class="client-list" aria-hidden="true">
+                <li><img src="assets/jetpack/logos/google.svg?v=color" alt="" /></li>
+                <li><img src="assets/jetpack/logos/meta.svg?v=color" alt="" /></li>
+                <li><img src="assets/jetpack/logos/ford.svg?v=color" alt="" /></li>
+                <li><img src="assets/jetpack/logos/redbull.svg?v=color" alt="" /></li>
+                <li><img src="assets/jetpack/logos/toyota.svg?v=color" alt="" /></li>
+                <li><img src="assets/jetpack/logos/pickle.png?v=color" alt="" /></li>
+                <li><img src="assets/jetpack/logos/zipline.svg?v=color" alt="" /></li>
+                <li><img src="assets/jetpack/logos/dyna.svg?v=color" alt="" /></li>
+                <li><img src="assets/jetpack/logos/uipath.svg?v=color" alt="" /></li>
+              </ul>
+              </div>
+            </div>
+          </section>
+
+          <div class="rainbow" aria-hidden="true"></div>
+        </div>
+        <div class="hero-mark" aria-hidden="true">
+          <svg viewBox="0 0 148 166" preserveAspectRatio="none">
+            <path class="paper" d="M1.5 1.5 H146.5 V164.5 H31.5 L1.5 134.5 Z" />
+            <path class="fold" d="M1.5 134.5 L31.5 164.5 L31.5 134.5 Z" />
+          </svg>
+          <img src="assets/jetpack/logo.gif?v=5" alt="" />
+        </div>
+      </main>
+    </div>
+    <div class="grass" aria-hidden="true"></div>
+    <div class="butterfly insect" aria-hidden="true">
+      <svg viewBox="-48 0 276 210">
+        <g class="wing wing-up">
+          <path d="M82 100 C74 78 68 62 52 48 C28 28 0 16 -10 22 C-28 32 -40 62 -26 84 C-12 104 36 112 80 112 Z" fill="#b388ff" />
+          <path d="M74 104 C56 82 28 58 12 54 C6 72 30 96 72 108 Z" fill="#7ddeb2" />
+          <ellipse cx="4" cy="44" rx="14" ry="9" fill="#bfe9ff" transform="rotate(-16 4 44)" />
+          <circle cx="-6" cy="74" r="7" fill="#bfe9ff" />
+          <path d="M98 100 C106 78 112 62 128 48 C152 28 180 16 190 22 C208 32 220 62 206 84 C192 104 144 112 100 112 Z" fill="#b388ff" />
+          <path d="M106 104 C124 82 152 58 168 54 C174 72 150 96 108 108 Z" fill="#7ddeb2" />
+          <ellipse cx="176" cy="44" rx="14" ry="9" fill="#bfe9ff" transform="rotate(16 176 44)" />
+          <circle cx="186" cy="74" r="7" fill="#bfe9ff" />
+        </g>
+        <g class="wing wing-down">
+          <path d="M82 114 C64 132 32 154 28 176 C26 192 52 200 72 184 C86 172 90 138 82 114 Z" fill="#ff4d8d" />
+          <circle cx="50" cy="168" r="13" fill="#ff8fb8" />
+          <path d="M98 114 C116 132 148 154 152 176 C154 192 128 200 108 184 C94 172 90 138 98 114 Z" fill="#ff4d8d" />
+          <circle cx="130" cy="168" r="13" fill="#ff8fb8" />
+        </g>
+        <ellipse cx="90" cy="120" rx="8" ry="26" fill="#ffc567" />
+        <circle cx="90" cy="90" r="9" fill="#ff5a45" />
+        <path d="M85 82 C80 66 74 50 66 38" fill="none" />
+        <circle cx="64" cy="35" r="3.2" fill="#1c1c1c" />
+        <path d="M95 82 C100 66 106 50 114 38" fill="none" />
+        <circle cx="116" cy="35" r="3.2" fill="#1c1c1c" />
+      </svg>
+    </div>
+    <div class="bumblebee insect" aria-hidden="true">
+      <svg viewBox="0 0 180 210">
+        <ellipse cx="90" cy="134" rx="32" ry="42" fill="#ffc567" />
+        <ellipse cx="90" cy="114" rx="30" ry="9" fill="#1c1c1c" />
+        <ellipse cx="90" cy="138" rx="27" ry="9" fill="#1c1c1c" />
+        <ellipse cx="90" cy="160" rx="17" ry="7" fill="#1c1c1c" />
+        <path d="M83 168 L90 194 L97 168 Z" fill="#1c1c1c" />
+        <ellipse cx="90" cy="94" rx="24" ry="18" fill="#1c1c1c" />
+        <ellipse cx="90" cy="96" rx="14" ry="10" fill="#ffc567" />
+        <path d="M70 102 C54 112 46 126 44 138" fill="none" />
+        <path d="M110 102 C126 112 134 126 136 138" fill="none" />
+        <g class="wing">
+          <path d="M90 95 C74 79 34 67 12 89 C24 111 66 123 90 111 Z" fill="#fff6e4" />
+          <path d="M90 95 C106 79 146 67 168 89 C156 111 114 123 90 111 Z" fill="#fff6e4" />
+        </g>
+        <circle cx="90" cy="66" r="18" fill="#1c1c1c" />
+        <circle cx="83" cy="64" r="4.2" fill="#fff6e4" />
+        <circle cx="97" cy="64" r="4.2" fill="#fff6e4" />
+        <path d="M80 54 C72 40 60 32 52 28" fill="none" />
+        <circle cx="50" cy="26" r="3.2" fill="#1c1c1c" />
+        <path d="M100 54 C108 40 120 32 128 28" fill="none" />
+        <circle cx="130" cy="26" r="3.2" fill="#1c1c1c" />
+      </svg>
+    </div>
+    <script>
+      (function () {
+        var dataNode = document.getElementById("jetpack-people");
+        var people = {};
+        try {
+          people = JSON.parse(dataNode.textContent);
+        } catch (err) {
+          people = {};
+        }
+
+        document.querySelectorAll("[data-person]").forEach(function (card) {
+          var info = people[card.getAttribute("data-person")] || {};
+          var link = card.querySelector(".li");
+          if (link) {
+            if (info.linkedin) {
+              link.href = info.linkedin;
+              link.target = "_blank";
+              link.rel = "noopener noreferrer";
+              link.setAttribute("aria-label", (info.name || "Profile") + " on LinkedIn");
+            } else {
+              link.setAttribute("aria-disabled", "true");
+              link.addEventListener("click", function (event) {
+                event.preventDefault();
+              });
+            }
+          }
+          if (info.photo) {
+            var img = card.querySelector(".portrait img");
+            if (img) {
+              img.alt = info.name || "";
+              img.src = info.photo;
+              img.hidden = false;
+              img.addEventListener("error", function () {
+                img.hidden = true;
+              });
+            }
+          }
+        });
+
+        var fineHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+        document.querySelectorAll(".stage").forEach(function (stage) {
+          function toggle() {
+            stage.classList.toggle("is-flipped");
+          }
+          if (fineHover) {
+            stage.addEventListener("keydown", function (event) {
+              if (event.key !== "Enter" && event.key !== " ") return;
+              event.preventDefault();
+              toggle();
+            });
+            stage.addEventListener("blur", function () {
+              stage.classList.remove("is-flipped");
+            });
+            return;
+          }
+          stage.addEventListener("click", function (event) {
+            if (event.target.closest("a")) return;
+            toggle();
+          });
+          stage.addEventListener("keydown", function (event) {
+            if (event.key !== "Enter" && event.key !== " ") return;
+            event.preventDefault();
+            toggle();
+          });
+        });
+
+        var grass = document.querySelector(".grass");
+        if (grass) {
+          var colors = ["#ff5a45", "#ffc567", "#7ddeb2", "#3aa0ff", "#b388ff", "#ff4d8d"];
+          var bends = [
+            "M15 4 C24 34 27 76 18 106 C12 99 7 106 8 106 C4 74 6 32 15 4 Z",
+            "M15 4 C6 36 3 80 12 106 C17 98 23 106 22 106 C26 76 24 34 15 4 Z",
+            "M17 2 C23 26 29 68 20 108 C13 100 5 108 7 108 C9 62 8 28 17 2 Z",
+            "M13 3 C7 30 1 74 11 108 C17 99 25 108 23 108 C21 68 22 26 13 3 Z"
+          ];
+          var ns = "http://www.w3.org/2000/svg";
+          var seed = 20261208;
+          var spacing = 12;
+          function rand() {
+            seed = (seed * 16807) % 2147483647;
+            return (seed - 1) / 2147483646;
+          }
+          function stroke(el) {
+            el.setAttribute("stroke", "#1c1c1c");
+            el.setAttribute("stroke-width", "1.5");
+            el.setAttribute("stroke-linejoin", "round");
+            el.setAttribute("stroke-linecap", "round");
+          }
+          function fillGrass() {
+            var width = grass.clientWidth || document.documentElement.clientWidth;
+            var count = Math.max(16, Math.ceil((width + 48) / spacing));
+            if (grass.getAttribute("data-count") === String(count)) return;
+            grass.setAttribute("data-count", String(count));
+            while (grass.firstChild) grass.removeChild(grass.firstChild);
+            seed = 20261208;
+            var order = [];
+            for (var n = 0; n < count; n++) order.push(n);
+            for (var n = count - 1; n > 0; n--) {
+              var swap = Math.floor(rand() * (n + 1));
+              var hold = order[n];
+              order[n] = order[swap];
+              order[swap] = hold;
+            }
+            for (var i = 0; i < count; i++) {
+              var svg = document.createElementNS(ns, "svg");
+              var height = Math.round(72 + rand() * 78);
+              var slot = order[i];
+              svg.setAttribute("viewBox", "0 0 30 110");
+              svg.setAttribute("class", "blade");
+              svg.style.setProperty("--h", height + "px");
+              svg.style.setProperty("--slim", (0.14 + rand() * 0.12).toFixed(3));
+              svg.style.setProperty("--lean", (rand() * 32 - 16).toFixed(1) + "deg");
+              svg.style.setProperty("--amp", (2.2 + rand() * 3.4).toFixed(1) + "deg");
+              svg.style.setProperty("--dur", (2.8 + rand() * 2.4).toFixed(2) + "s");
+              svg.style.setProperty("--delay", (-rand() * 4.6).toFixed(2) + "s");
+              svg.style.left = (-24 + slot * spacing + (rand() - 0.5) * 16) + "px";
+              svg.style.zIndex = String(1 + Math.floor(rand() * 4));
+              svg.style.color = colors[Math.floor(rand() * colors.length)];
+              var path = document.createElementNS(ns, "path");
+              path.setAttribute("d", bends[Math.floor(rand() * bends.length)]);
+              path.setAttribute("fill", "currentColor");
+              stroke(path);
+              svg.appendChild(path);
+              grass.appendChild(svg);
+            }
+
+          function daisy(opts) {
+            var svg = document.createElementNS(ns, "svg");
+            svg.setAttribute("viewBox", "0 0 64 156");
+            svg.setAttribute("class", "daisy");
+            svg.style.setProperty("--h", opts.h + "px");
+            svg.style.setProperty("--lean", opts.lean);
+            svg.style.setProperty("--amp", "2.4deg");
+            svg.style.setProperty("--dur", opts.dur);
+            svg.style.setProperty("--delay", opts.delay);
+            svg.style.left = opts.left;
+            svg.style.zIndex = "8";
+            var stem = document.createElementNS(ns, "path");
+            stem.setAttribute("d", "M32 154 C27 118 38 86 32 62 C37 86 42 118 37 154 Z");
+            stem.setAttribute("fill", opts.stem);
+            stroke(stem);
+            svg.appendChild(stem);
+            var leaf = document.createElementNS(ns, "ellipse");
+            leaf.setAttribute("cx", opts.leafX);
+            leaf.setAttribute("cy", "102");
+            leaf.setAttribute("rx", "9");
+            leaf.setAttribute("ry", "4.5");
+            leaf.setAttribute("fill", opts.stem);
+            leaf.setAttribute("transform", "rotate(" + opts.leafTurn + " " + opts.leafX + " 102)");
+            stroke(leaf);
+            svg.appendChild(leaf);
+            var head = document.createElementNS(ns, "g");
+            head.setAttribute("transform", "translate(32 40)");
+            for (var p = 0; p < 8; p++) {
+              var petal = document.createElementNS(ns, "ellipse");
+              petal.setAttribute("cx", "0");
+              petal.setAttribute("cy", "-15");
+              petal.setAttribute("rx", "6.5");
+              petal.setAttribute("ry", "12");
+              petal.setAttribute("fill", "#fff6e4");
+              petal.setAttribute("transform", "rotate(" + (p * 45) + ")");
+              stroke(petal);
+              head.appendChild(petal);
+            }
+            var center = document.createElementNS(ns, "circle");
+            center.setAttribute("r", "7.5");
+            center.setAttribute("fill", opts.center);
+            stroke(center);
+            head.appendChild(center);
+            svg.appendChild(head);
+            grass.appendChild(svg);
+          }
+
+          daisy({
+            h: 168,
+            left: "17%",
+            lean: "-7deg",
+            dur: "4.4s",
+            delay: "-0.6s",
+            stem: "#7ddeb2",
+            center: "#ffc567",
+            leafX: "46",
+            leafTurn: "28"
+          });
+          daisy({
+            h: 154,
+            left: "73%",
+            lean: "8deg",
+            dur: "3.8s",
+            delay: "-2.1s",
+            stem: "#7ddeb2",
+            center: "#ff4d8d",
+            leafX: "18",
+            leafTurn: "-32"
+          });
+          }
+          fillGrass();
+          window.addEventListener("resize", fillGrass);
+          if (window.ResizeObserver) new ResizeObserver(fillGrass).observe(grass);
+        }
+
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          document.querySelectorAll(".insect").forEach(function (insect) {
+            var place = insect.getBoundingClientRect();
+            var flyX = place.left + window.scrollX;
+            var flyY = place.top + window.scrollY;
+            insect.style.transition = "none";
+            insect.style.left = flyX.toFixed(1) + "px";
+            insect.style.top = flyY.toFixed(1) + "px";
+            insect.getBoundingClientRect();
+            insect.style.transition = "";
+
+            var stage = "perched";
+            var exitEdge = "";
+            var exitY = 0;
+            var cursorX = 0;
+            var cursorY = 0;
+            var edges = ["left", "right", "top", "bottom"];
+            var acceptEnd = false;
+
+            function outside(edge, fixedY) {
+              var w = insect.offsetWidth;
+              var h = insect.offsetHeight;
+              var pad = 56;
+              var viewX = window.scrollX;
+              var viewY = window.scrollY;
+              var x = viewX + Math.random() * Math.max(1, window.innerWidth - w);
+              var y = fixedY == null
+                ? viewY + Math.random() * Math.max(1, window.innerHeight - h)
+                : fixedY;
+              if (edge === "left") return { x: viewX - w - pad, y: y };
+              if (edge === "right") return { x: viewX + window.innerWidth + pad, y: y };
+              if (edge === "top") return { x: x, y: viewY - h - pad };
+              return { x: x, y: viewY + window.innerHeight + pad };
+            }
+
+            function awayEdge(x, y) {
+              return edges.slice().sort(function (a, b) {
+                function room(edge) {
+                  if (edge === "left") return x;
+                  if (edge === "right") return window.innerWidth - x;
+                  if (edge === "top") return y;
+                  return window.innerHeight - y;
+                }
+                return room(b) - room(a);
+              })[0];
+            }
+
+            function pickPerch() {
+              var margin = 24;
+              var pageW = document.documentElement.clientWidth;
+              var pageH = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+              var minX = margin;
+              var maxX = Math.max(minX + 1, pageW - insect.offsetWidth - margin);
+              var minY = margin;
+              var maxY = Math.max(minY + 1, pageH - insect.offsetHeight - margin);
+              var x = (minX + maxX) / 2;
+              var y = (minY + maxY) / 2;
+              var best = -1;
+              for (var i = 0; i < 12; i++) {
+                var tx = minX + Math.random() * (maxX - minX);
+                var ty = minY + Math.random() * (maxY - minY);
+                var away = Math.hypot(tx - cursorX, ty - cursorY);
+                if (away > best) {
+                  best = away;
+                  x = tx;
+                  y = ty;
+                }
+              }
+              return { x: x, y: y };
+            }
+
+            function go(x, y) {
+              var dist = Math.hypot(x - flyX, y - flyY);
+              var dur = Math.min(2.3, Math.max(0.7, dist / 360));
+              var angle = Math.atan2(y - flyY, x - flyX) * 180 / Math.PI + 90;
+              acceptEnd = false;
+              insect.classList.add("is-flying");
+              insect.style.transitionDuration = dur.toFixed(2) + "s";
+              insect.style.setProperty("--flap", (dist > 260 ? 0.12 : 0.21).toFixed(2) + "s");
+              insect.style.left = x.toFixed(1) + "px";
+              insect.style.top = y.toFixed(1) + "px";
+              insect.style.transform = "rotate(" + angle.toFixed(1) + "deg)";
+              flyX = x;
+              flyY = y;
+              window.requestAnimationFrame(function () {
+                acceptEnd = true;
+              });
+            }
+
+            function flee(event) {
+              if (stage !== "perched") return;
+              cursorX = event.clientX + window.scrollX;
+              cursorY = event.clientY + window.scrollY;
+              exitEdge = awayEdge(event.clientX, event.clientY);
+              stage = "leaving";
+              var horizontal = exitEdge === "left" || exitEdge === "right";
+              if (horizontal) exitY = flyY;
+              var out = outside(exitEdge, horizontal ? exitY : null);
+              go(out.x, out.y);
+            }
+
+            function pointerDistance(event) {
+              var rect = insect.getBoundingClientRect();
+              var dx = Math.max(rect.left - event.clientX, 0, event.clientX - rect.right);
+              var dy = Math.max(rect.top - event.clientY, 0, event.clientY - rect.bottom);
+              return Math.hypot(dx, dy);
+            }
+
+            document.addEventListener("pointermove", function (event) {
+              if (stage !== "perched") return;
+              if (pointerDistance(event) <= 100) flee(event);
+            });
+            if (!fineHover) {
+              document.addEventListener("click", function (event) {
+                if (stage !== "perched") return;
+                flee(event);
+              });
+            }
+            insect.addEventListener("transitionend", function (event) {
+              if (!acceptEnd || event.target !== insect) return;
+              if (event.propertyName !== "left" && event.propertyName !== "top") return;
+              acceptEnd = false;
+              if (stage === "leaving") {
+                var entry;
+                var from;
+                if (exitEdge === "left" || exitEdge === "right") {
+                  entry = exitEdge === "left" ? "right" : "left";
+                  from = outside(entry, exitY);
+                } else {
+                  var choices = edges.filter(function (edge) { return edge !== exitEdge; });
+                  entry = choices[Math.floor(Math.random() * choices.length)];
+                  from = outside(entry);
+                }
+                var perch = pickPerch();
+                var angle = Math.atan2(perch.y - from.y, perch.x - from.x) * 180 / Math.PI + 90;
+                stage = "entering";
+                insect.style.transition = "none";
+                insect.style.left = from.x.toFixed(1) + "px";
+                insect.style.top = from.y.toFixed(1) + "px";
+                insect.style.transform = "rotate(" + angle.toFixed(1) + "deg)";
+                flyX = from.x;
+                flyY = from.y;
+                insect.getBoundingClientRect();
+                insect.style.transition = "";
+                go(perch.x, perch.y);
+                return;
+              }
+              stage = "perched";
+              insect.classList.remove("is-flying");
+            });
+
+          });
+        }
+
+        var logoMarquee = document.querySelector(".client-marquee");
+        var logoTrack = document.querySelector(".client-track");
+        function fillLogos() {
+          if (!logoMarquee || !logoTrack) return;
+          var seed = logoTrack.querySelector(".client-list");
+          if (!seed) return;
+          var setW = seed.offsetWidth;
+          if (!setW) return;
+          var need = 2;
+          while ((need - 1) * setW < logoMarquee.clientWidth + 1 && need < 8) need += 1;
+          var key = setW + "x" + need;
+          if (logoTrack.getAttribute("data-loop") === key) return;
+          logoTrack.style.setProperty("--loop", setW + "px");
+          while (logoTrack.children.length > 1) logoTrack.removeChild(logoTrack.lastElementChild);
+          for (var i = 1; i < need; i++) {
+            var clone = seed.cloneNode(true);
+            clone.setAttribute("aria-hidden", "true");
+            clone.querySelectorAll("img").forEach(function (img) { img.alt = ""; });
+            logoTrack.appendChild(clone);
+          }
+          logoTrack.setAttribute("data-loop", key);
+        }
+        fillLogos();
+        window.addEventListener("resize", fillLogos);
+        if (logoTrack) {
+          logoTrack.querySelectorAll("img").forEach(function (img) {
+            if (!img.complete) img.addEventListener("load", fillLogos);
+          });
+        }
+
+        var hero = document.querySelector(".hero");
+        var mark = document.querySelector(".hero-mark");
+        function placeMark() {
+          if (!hero || !mark) return;
+          var narrow = window.matchMedia("(max-width: 860px)").matches;
+          if (narrow) {
+            var noteW = Math.min(hero.offsetWidth * 0.62, 300) * 0.64;
+            var noteH = noteW * 166 / 148;
+            mark.style.height = noteH + "px";
+            mark.style.width = noteW + "px";
+            mark.style.top = (hero.offsetTop + 14) + "px";
+            hero.style.paddingTop = (noteH + 46) + "px";
+            return;
+          }
+          hero.style.paddingTop = "";
+          var h = hero.offsetHeight;
+          var w = h * 148 / 166;
+          var maxW = hero.offsetWidth * 0.46;
+          if (w > maxW) {
+            w = maxW;
+            h = w * 166 / 148;
+          }
+          h *= 0.9;
+          w *= 0.9;
+          mark.style.height = h + "px";
+          mark.style.width = w + "px";
+          mark.style.top = (hero.offsetTop + (hero.offsetHeight - h) / 2) + "px";
+        }
+        placeMark();
+        window.addEventListener("resize", placeMark);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeMark);
+      })();
+    </script>
+  </body>
+</html>
